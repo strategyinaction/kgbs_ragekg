@@ -15,7 +15,6 @@ Giovanni Semeraro. University of Bari Aldo Moro and 3 Horizons.
 |---|---|
 | [`questions/evaluation-questions.md`](questions/evaluation-questions.md) | The 18 evaluation questions, grouped by category |
 | [`questions/reference-answers.md`](questions/reference-answers.md) | The expert-written reference answers, one per question |
-| `graph/` | A dump of the knowledge graph as evaluated |
 
 The benchmark is eighteen questions about a single organisation, written by a domain expert
 together with the reference answers, in six categories of increasing inferential demand:
@@ -31,9 +30,18 @@ uneven quality, financial exhibits and a draft strategy — and no public corpus
 It comprises a case narrative, fourteen executive-interview transcripts, financial and sales
 exhibits, marketing reports and an internal strategy document.
 
-**The document corpus is not published here.** It is client-derived. It is **available on
-request** from the authors, for research and teaching use, on the condition that it is not
-redistributed.
+**The document corpus is not published here.** It is client-derived. It is available on
+request, along with the knowledge graph — see below.
+
+## Available on request
+
+Two further resources sit outside this repository. Both are available for research and
+teaching use, on the condition that they are not redistributed.
+
+| Resource | Request from |
+|---|---|
+| A dump of the knowledge graph as evaluated | Lucia Siciliani, `lucia.siciliani@uniba.it` |
+| The Maison Clémont document corpus | Alex Jordan, `ajordan@3horizons.com` |
 
 ## What is not released
 
@@ -69,5 +77,5 @@ not covered by that licence and is made available on request under separate term
 
 ## Contact
 
-- Paper — Lucia Siciliani, `lucia.siciliani@uniba.it`
-- Case study — Alex Jordan, `ajordan@3horizons.com`
+- The paper, and the knowledge graph — Lucia Siciliani, `lucia.siciliani@uniba.it`
+- The Maison Clémont case study — Alex Jordan, `ajordan@3horizons.com`
